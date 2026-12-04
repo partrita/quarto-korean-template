@@ -1,5 +1,8 @@
 # quarto-korean-pdf
 
+[![Release](https://img.shields.io/github/v/release/partrita/quarto-korean-template?display_name=tag)](https://github.com/partrita/quarto-korean-template/releases)
+[![License](https://img.shields.io/github/license/partrita/quarto-korean-template.svg)](https://github.com/partrita/quarto-korean-template/blob/main/LICENSE)
+
 ## 목적
 
 이 프로젝트는 [Quarto](https://quarto.org/)를 사용하여 한국어 콘텐츠가 포함된 PDF 문서를 생성하는 방법을 보여줍니다. `pixi`를 사용하여 프로젝트 환경 및 종속성을 관리합니다.
